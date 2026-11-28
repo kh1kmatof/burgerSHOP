@@ -9,6 +9,11 @@
 </head>
 
 <body class="dark-mode">
+    <script>
+        if (localStorage.getItem('burgershop_theme') === 'light') {
+            document.body.classList.remove('dark-mode')
+        }
+    </script>`
     <nav class="nav">
         <div class="container">
             <a href="index.html" class="nav-logo">Burger<span>SHOP</span></a>
